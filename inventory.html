@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Inventory - Prosperity Auto Nigeria | Browse Quality Vehicles</title>
+    <meta name="description" content="Browse our extensive inventory of quality cars, SUVs, and luxury vehicles. Find your perfect match with detailed specifications, pricing, and financing options.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=32&q=80">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">Prosperity Auto</a>
+            
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="inventory.html">Inventory</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <!-- <li><a href="blog.html">Blog</a></li> -->
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="theme-toggle">Dark</button>
+            </div>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Overlay for mobile menu -->
+    <div class="overlay"></div>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 40vh; background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+        <div class="hero-content">
+            <h1>Our Vehicle Inventory</h1>
+            <p>Quality vehicles for every Nigerian lifestyle and budget</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="section" style="padding-top: 2rem; padding-bottom: 1rem;">
+        <div class="container">
+            <div class="filter-bar">
+                <h3 style="margin-bottom: 1.5rem; color: var(--text-primary);">Find Your Perfect Vehicle</h3>
+                <div class="filter-row">
+                    <div class="filter-group">
+                        <label for="brand-filter">Brand</label>
+                        <select id="brand-filter">
+                            <option value="">All Brands</option>
+                            <option value="Toyota">Toyota</option>
+                            <option value="Honda">Honda</option>
+                            <option value="Mercedes-Benz">Mercedes-Benz</option>
+                            <option value="Hyundai">Hyundai</option>
+                            <option value="Ford">Ford</option>
+                            <option value="BMW">BMW</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="year-filter">Year</label>
+                        <select id="year-filter">
+                            <option value="">All Years</option>
+                            <option value="2023">2023</option>
+                            <option value="2022">2022</option>
+                            <option value="2021">2021</option>
+                            <option value="2020">2020</option>
+                            <option value="2019">2019</option>
+                            <option value="2018">2018</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="fuel-filter">Fuel Type</label>
+                        <select id="fuel-filter">
+                            <option value="">All Fuel Types</option>
+                            <option value="Petrol">Petrol</option>
+                            <option value="Diesel">Diesel</option>
+                            <option value="Hybrid">Hybrid</option>
+                            <option value="Electric">Electric</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="min-price">Min Price (₦)</label>
+                        <input type="number" id="min-price" placeholder="0" min="0" step="100000">
+                    </div>
+                </div>
+                
+                <div style="margin-top: 1rem; text-align: center;">
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">💡 Tip: Use filters to narrow down your search and find the perfect vehicle for your needs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventory Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="cars-grid">
+                <!-- Cars will be dynamically populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Car Details Modal -->
+    <div class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-images">
+                <!-- Images will be populated by JavaScript -->
+            </div>
+            <div class="modal-body">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Financing Options -->
+    <section class="section" style="background: var(--secondary-bg);">
+        <div class="container">
+            <h2 class="section-title">Flexible Financing Options</h2>
+            <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">Make your dream car affordable with our flexible payment plans</p>
+            
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">🏦</div>
+                    <h3>Bank Partnerships</h3>
+                    <p>Partner with leading Nigerian banks for competitive interest rates and flexible terms up to 5 years.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 1rem; text-align: left;">
+                        <li style="padding: 0.25rem 0; color: var(--text-secondary);">✓ First Bank Nigeria</li>
+                        <li style="padding: 0.25rem 0; color: var(--text-secondary);">✓ Zenith Bank</li>
+                        <li style="padding: 0.25rem 0; color: var(--text-secondary);">✓ Access Bank</li>
+                        <li style="padding: 0.25rem 0; color: var(--text-secondary);">✓ GTBank</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">💳</div>
+                    <h3>Down Payment</h3>
+                    <p>Start with as low as 20% down payment and spread the balance over comfortable monthly installments.</p>
+                    <div style="margin-top: 1rem; padding: 1rem; background: var(--primary-bg); border-radius: 8px; text-align: left;">
+                        <p style="margin: 0; color: var(--text-secondary); font-size: 0.9rem;"><strong>Example:</strong> ₦15M car = ₦3M down + ₦200K/month for 5 years</p>
+                    </div>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">📊</div>
+                    <h3>Quick Approval</h3>
+                    <p>Get pre-approved in 24 hours with our streamlined process and digital documentation system.</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="https://wa.me/2348123456789?text=I'd like to get pre-approved for car financing" class="btn" target="_blank" style="font-size: 0.9rem;">Get Pre-Approved</a>
+                    </div>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Insurance Included</h3>
+                    <p>Comprehensive insurance packages included in your financing plan for complete peace of mind.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 1rem; text-align: left;">
+                        <li style="padding: 0.25rem 0; color: var(--text-secondary);">✓ Third Party Coverage</li>
+                        <li style="padding: 0.25rem 0; color: var(--text-secondary);">✓ Comprehensive Coverage</li>
+                        <li style="padding: 0.25rem 0; color: var(--text-secondary);">✓ Extended Warranty</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trade-In Section -->
+    <section class="section">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center;">
+                <div class="fade-in">
+                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Trade-In Your Current Car" style="border-radius: 15px; box-shadow: 0 10px 30px var(--shadow);" loading="lazy">
+                </div>
+                <div class="fade-in">
+                    <h2 style="font-size: 2rem; margin-bottom: 1rem; color: var(--text-primary);">Trade-In Your Current Vehicle</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        Get the best value for your current vehicle when upgrading to a newer model. Our expert appraisers provide fair market value assessments to reduce your new car cost.
+                    </p>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem;">
+                        <div style="background: var(--secondary-bg); padding: 1rem; border-radius: 8px;">
+                            <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">📋 Free Appraisal</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">Professional vehicle assessment</p>
+                        </div>
+                        <div style="background: var(--secondary-bg); padding: 1rem; border-radius: 8px;">
+                            <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">💰 Fair Market Value</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">Competitive trade-in prices</p>
+                        </div>
+                        <div style="background: var(--secondary-bg); padding: 1rem; border-radius: 8px;">
+                            <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">📄 Easy Process</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">Hassle-free documentation</p>
+                        </div>
+                        <div style="background: var(--secondary-bg); padding: 1rem; border-radius: 8px;">
+                            <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">⚡ Same Day</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">Quick turnaround time</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="https://wa.me/2348123456789?text=I'd like to get my car appraised for trade-in" class="btn" target="_blank">Get Free Appraisal</a>
+                        <a href="contact.html" class="btn btn-outline">Visit Our Showroom</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Categories -->
+    <section class="section" style="background: var(--secondary-bg);">
+        <div class="container">
+            <h2 class="section-title">Popular Vehicle Categories</h2>
+            <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">Explore vehicles by category to find what suits your lifestyle</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sedans" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Sedans</h3>
+                        <p>Perfect for city driving and fuel efficiency</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1549399046-4b3c73a99c22?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="SUVs" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>SUVs</h3>
+                        <p>Versatile vehicles for families and adventures</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury Cars" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Luxury Cars</h3>
+                        <p>Premium vehicles with advanced features</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Compact Cars" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Compact Cars</h3>
+                        <p>Affordable and economical for daily use</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Trucks & Pickups" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Trucks & Pickups</h3>
+                        <p>Built tough for work and recreation</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sports Cars" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Sports Cars</h3>
+                        <p>High-performance vehicles for enthusiasts</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section" style="background: var(--accent-color); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white; margin-bottom: 1rem;">Found Your Dream Car?</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.9;">Schedule a test drive today or get in touch with our sales team for personalized assistance.</p>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="https://wa.me/2348123456789?text=I'm interested in scheduling a test drive" class="btn" style="background: white; color: var(--accent-color);" target="_blank">Schedule Test Drive</a>
+                <a href="contact.html" class="btn btn-outline" style="border-color: white; color: white;">Contact Sales Team</a>
+                <a href="services.html" class="btn btn-outline" style="border-color: white; color: white;">Learn About Financing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <h3>Get Notified of New Arrivals</h3>
+            <p>Be the first to know when new vehicles arrive in our inventory</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Prosperity Auto Nigeria</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 1rem;">Nigeria's trusted partner for quality vehicles, financing, and automotive services.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="inventory.html">Inventory</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="services.html">Car Financing</a></li>
+                    <li><a href="services.html">Trade-In</a></li>
+                    <li><a href="services.html">Service & Repair</a></li>
+                    <li><a href="services.html">Insurance</a></li>
+                    <li><a href="services.html">Documentation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+                    <div class="contact-details">
+                        <h4>Address</h4>
+                        <p>123 Abuja, Nigeria</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <p>+234 812 345 6789</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p>info@prosperityauto.ng</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Prosperity Auto Nigeria. All rights reserved. | Built for Nigerian roads, trusted by Nigerian families.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

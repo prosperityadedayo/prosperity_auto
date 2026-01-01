@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Prosperity Auto Nigeria | Showroom & Vehicle Photos</title>
+    <meta name="description" content="Explore our photo gallery featuring our modern showroom, extensive vehicle inventory, service facilities, and satisfied customers. See why Prosperity Auto is Nigeria's trusted dealership.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=32&q=80">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">Prosperity Auto</a>
+            
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="inventory.html">Inventory</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <!-- <li><a href="blog.html">Blog</a></li> -->
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="theme-toggle">Dark</button>
+            </div>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Overlay for mobile menu -->
+    <div class="overlay"></div>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 50vh; background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1562911791-c7a97b729ec5?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+        <div class="hero-content">
+            <h1>Our Gallery</h1>
+            <p>Explore our showroom, vehicles, and facilities</p>
+        </div>
+    </section>
+
+    <!-- Gallery Categories -->
+    <section class="section" style="padding-top: 2rem; padding-bottom: 1rem;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h2 style="margin-bottom: 1rem; color: var(--text-primary);">Browse by Category</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 2rem;">Click on any image to view in full size with details</p>
+                
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem;">
+                    <button class="btn gallery-filter active" data-category="all">All Photos</button>
+                    <button class="btn btn-outline gallery-filter" data-category="showroom">Showroom</button>
+                    <button class="btn btn-outline gallery-filter" data-category="vehicles">Vehicles</button>
+                    <button class="btn btn-outline gallery-filter" data-category="service">Service Center</button>
+                    <button class="btn btn-outline gallery-filter" data-category="events">Events</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Gallery Grid -->
+    <section class="section" style="padding-top: 1rem;">
+        <div class="container">
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Showroom Photos -->
+                <div class="gallery-item fade-in" data-category="showroom">
+                    <img src="https://images.unsplash.com/photo-1562911791-c7a97b729ec5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Modern Showroom Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Modern Showroom Interior</h3>
+                        <p>Our spacious Lagos showroom featuring the latest vehicle models</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="showroom">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Customer Lounge Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Customer Lounge Area</h3>
+                        <p>Comfortable waiting area with complimentary refreshments</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="showroom">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Sales Consultation" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Sales Consultation</h3>
+                        <p>Our expert sales team providing personalized service</p>
+                    </div>
+                </div>
+
+                <!-- Vehicle Photos -->
+                <div class="gallery-item fade-in" data-category="vehicles">
+                    <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Toyota Camry Collection" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Toyota Camry Collection</h3>
+                        <p>Various models and years of reliable Toyota Camry sedans</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="vehicles">
+                    <img src="https://images.unsplash.com/photo-1549399046-4b3c73a99c22?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="SUV Collection" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>SUV Collection</h3>
+                        <p>Premium SUVs perfect for Nigerian families and terrain</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="vehicles">
+                    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury Vehicle Section" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Luxury Vehicle Section</h3>
+                        <p>Premium Mercedes-Benz and BMW models for discerning customers</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="vehicles">
+                    <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Honda Inventory" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Honda Inventory</h3>
+                        <p>Reliable Honda vehicles known for durability and efficiency</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="vehicles">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Compact Car Section" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Compact Car Section</h3>
+                        <p>Affordable and fuel-efficient options for every budget</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="vehicles">
+                    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=" alt="Pickup Trucks" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Pickup Trucks</h3>
+                        <p>Rugged pickup trucks for business and personal use</p>
+                    </div>
+                </div>
+
+                <!-- Service Center Photos -->
+                <div class="gallery-item fade-in" data-category="service">
+                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Service Bay" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Modern Service Bay</h3>
+                        <p>State-of-the-art equipment for all vehicle maintenance needs</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="service">
+                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Diagnostic Equipment" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Advanced Diagnostics</h3>
+                        <p>Computer diagnostic systems for accurate problem identification</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="service">
+                    <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Parts Department" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Parts Department</h3>
+                        <p>Extensive inventory of genuine parts for all vehicle brands</p>
+                    </div>
+                </div>
+
+                <!-- Event Photos -->
+                <div class="gallery-item fade-in" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Grand Opening" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Grand Opening Ceremony</h3>
+                        <p>Opening of our new Victoria Island location in 2023</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Customer Appreciation Event" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Customer Appreciation Day</h3>
+                        <p>Annual event celebrating our valued customers and community</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7dd9ea0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Team Training" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Staff Training Session</h3>
+                        <p>Continuous education to provide exceptional customer service</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="showroom">
+                    <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Financing Office" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Financing Office</h3>
+                        <p>Private consultation rooms for financing discussions</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="vehicles">
+                    <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Premium Sports Cars" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Premium Sports Cars</h3>
+                        <p>High-performance vehicles for automotive enthusiasts</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="service">
+                    <img src="https://images.unsplash.com/photo-1486754735734-325b5831c3ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Quality Control" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Quality Control Station</h3>
+                        <p>Rigorous quality checks ensure every vehicle meets our standards</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="showroom">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Exterior View" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Showroom Exterior</h3>
+                        <p>Modern architectural design in the heart of Lagos</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Award Ceremony" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Industry Awards</h3>
+                        <p>Recognition for excellence in automotive retail and service</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="vehicles">
+                    <img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Electric Vehicles" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Electric & Hybrid Section</h3>
+                        <p>Eco-friendly vehicles for environmentally conscious customers</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="service">
+                    <img src="https://images.unsplash.com/photo-1609139003551-ee40f5f73ec0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Waiting Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Service Waiting Area</h3>
+                        <p>Comfortable space for customers during vehicle service</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div style="text-align: center; margin-top: 3rem;">
+                <button class="btn" id="load-more-btn">Load More Photos</button>
+                <p style="color: var(--text-secondary); margin-top: 1rem; font-size: 0.9rem;">Showing <span id="visible-count">20</span> of <span id="total-count">20</span> photos</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="modal" id="lightbox-modal">
+        <div class="modal-content" style="max-width: 90vw; max-height: 90vh; padding: 0; background: transparent; box-shadow: none;">
+            <button class="modal-close" style="background: rgba(255, 255, 255, 0.9); color: #333; z-index: 2002;">&times;</button>
+            
+            <!-- Navigation Arrows -->
+            <button id="prev-btn" style="position: absolute; left: 20px; top: 50%; transform: translateY(-50%); background: rgba(255, 255, 255, 0.9); border: none; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; font-size: 1.5rem; z-index: 2001; display: flex; align-items: center; justify-content: center;">‹</button>
+            <button id="next-btn" style="position: absolute; right: 20px; top: 50%; transform: translateY(-50%); background: rgba(255, 255, 255, 0.9); border: none; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; font-size: 1.5rem; z-index: 2001; display: flex; align-items: center; justify-content: center;">›</button>
+            
+            <div id="lightbox-content" style="text-align: center;">
+                <img id="lightbox-image" style="max-width: 100%; max-height: 70vh; object-fit: contain; border-radius: 8px;">
+                <div style="background: rgba(0, 0, 0, 0.8); color: white; padding: 1rem; border-radius: 0 0 8px 8px;">
+                    <h3 id="lightbox-title" style="margin-bottom: 0.5rem;"></h3>
+                    <p id="lightbox-description" style="margin: 0; opacity: 0.9;"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Virtual Tour Section -->
+    <section class="section" style="background: var(--secondary-bg);">
+        <div class="container">
+            <h2 class="section-title">Take a Virtual Tour</h2>
+            <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">Experience our facilities from the comfort of your home</p>
+            
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon"></div>
+                    <h3>Showroom Tour</h3>
+                    <p>Walk through our modern showroom and see our vehicle displays, customer areas, and financing offices.</p>
+                    <a href="https://wa.me/2348123456789?text=I'd like to schedule a virtual showroom tour" class="btn mt-2" target="_blank">Schedule Tour</a>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon"></div>
+                    <h3>Service Center Tour</h3>
+                    <p>See our state-of-the-art service bays, diagnostic equipment, and parts department in action.</p>
+                    <a href="https://wa.me/2348123456789?text=I'd like to see the service center facilities" class="btn mt-2" target="_blank">View Facilities</a>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon"></div>
+                    <h3>360° Vehicle Views</h3>
+                    <p>Get detailed 360-degree views of any vehicle in our inventory before visiting the showroom.</p>
+                    <a href="inventory.html" class="btn mt-2">Browse Inventory</a>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon"></div>
+                    <h3>Live Video Call</h3>
+                    <p>Connect with our sales team for a live video tour and get answers to all your questions.</p>
+                    <a href="https://wa.me/2348123456789?text=I'd like to schedule a live video call" class="btn mt-2" target="_blank">Start Video Call</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Photos Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Happy Customers</h2>
+            <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem;">See the joy on our customers' faces when they drive away with their dream cars</p>
+            
+            <div class="blog-grid">
+                <div class="blog-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=8" alt="Happy Customer with New Car" loading="lazy">
+                    <div class="blog-content">
+                        <h3 class="blog-title">Mr. Adebayo with his New Toyota RAV4</h3>
+                        <p class="blog-excerpt">"The team at Prosperity Auto made my car buying experience seamless. Great financing options and excellent service!"</p>
+                        <p style="color: var(--accent-color); font-weight: 600;">Lagos, Nigeria</p>
+                    </div>
+                </div>
+                
+                <div class="blog-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b9e10da3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Family with New SUV" loading="lazy">
+                    <div class="blog-content">
+                        <h3 class="blog-title">The Mohammed Family's New SUV</h3>
+                        <p class="blog-excerpt">"Perfect family vehicle with all the safety features we needed. The kids love the spacious interior!"</p>
+                        <p style="color: var(--accent-color); font-weight: 600;">Abuja, Nigeria</p>
+                    </div>
+                </div>
+                
+                <div class="blog-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Business Owner with New Vehicle" loading="lazy">
+                    <div class="blog-content">
+                        <h3 class="blog-title">Entrepreneur's Business Vehicle</h3>
+                        <p class="blog-excerpt">"This pickup truck has been perfect for my construction business. Reliable, tough, and great value for money."</p>
+                        <p style="color: var(--accent-color); font-weight: 600;">Port Harcourt, Nigeria</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section" style="background: var(--accent-color); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white; margin-bottom: 1rem;">Ready to Visit Our Showroom?</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.9;">Experience our facilities in person and find your perfect vehicle with personalized service.</p>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn" style="background: white; color: var(--accent-color);">Visit Showroom</a>
+                <a href="inventory.html" class="btn btn-outline" style="border-color: white; color: white;">Browse Inventory</a>
+                <a href="https://wa.me/2348123456789?text=I'd like to schedule a showroom visit" class="btn btn-outline" style="border-color: white; color: white;" target="_blank">Schedule Visit</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <h3>Get Updates & New Photos</h3>
+            <p>Be the first to see new vehicle arrivals and showroom updates</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Prosperity Auto Nigeria</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 1rem;">Nigeria's trusted partner for quality vehicles, financing, and automotive services.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="inventory.html">Inventory</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="services.html">Car Financing</a></li>
+                    <li><a href="services.html">Trade-In</a></li>
+                    <li><a href="services.html">Service & Repair</a></li>
+                    <li><a href="services.html">Insurance</a></li>
+                    <li><a href="services.html">Documentation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+                    <div class="contact-details">
+                        <h4>Address</h4>
+                        <p>123 Abuja, Nigeria</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <p>+234 812 345 6789</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p>info@prosperityauto.ng</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Prosperity Auto Nigeria. All rights reserved. | Built for Nigerian roads, trusted by Nigerian families.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Gallery-specific JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            const filterButtons = document.querySelectorAll('.gallery-filter');
+            const lightboxModal = document.getElementById('lightbox-modal');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxTitle = document.getElementById('lightbox-title');
+            const lightboxDescription = document.getElementById('lightbox-description');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const loadMoreBtn = document.getElementById('load-more-btn');
+            const visibleCountSpan = document.getElementById('visible-count');
+            const totalCountSpan = document.getElementById('total-count');
+            
+            let currentImageIndex = 0;
+            let visibleImages = Array.from(galleryItems);
+            let itemsToShow = 20;
+            let currentlyVisible = 20;
+            
+            // Initialize gallery
+            updateVisibleItems();
+            updateCounters();
+            
+            // Filter functionality
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const category = this.dataset.category;
+                    
+                    // Update button states
+                    filterButtons.forEach(btn => {
+                        btn.classList.remove('active');
+                        btn.classList.add('btn-outline');
+                        btn.classList.remove('btn');
+                    });
+                    this.classList.add('active');
+                    this.classList.add('btn');
+                    this.classList.remove('btn-outline');
+                    
+                    // Filter items
+                    galleryItems.forEach(item => {
+                        if (category === 'all' || item.dataset.category === category) {
+                            item.style.display = 'block';
+                            item.classList.add('fade-in');
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                    
+                    // Update visible items array
+                    visibleImages = Array.from(galleryItems).filter(item => 
+                        category === 'all' || item.dataset.category === category
+                    );
+                    
+                    // Reset load more functionality
+                    currentlyVisible = Math.min(itemsToShow, visibleImages.length);
+                    updateVisibleItems();
+                    updateCounters();
+                });
+            });
+            
+            // Load more functionality
+            loadMoreBtn.addEventListener('click', function() {
+                const remainingItems = visibleImages.length - currentlyVisible;
+                const itemsToAdd = Math.min(remainingItems, itemsToShow);
+                
+                for (let i = currentlyVisible; i < currentlyVisible + itemsToAdd; i++) {
+                    if (visibleImages[i]) {
+                        visibleImages[i].style.display = 'block';
+                        visibleImages[i].classList.add('fade-in');
+                    }
+                }
+                
+                currentlyVisible += itemsToAdd;
+                updateCounters();
+                
+                if (currentlyVisible >= visibleImages.length) {
+                    loadMoreBtn.style.display = 'none';
+                }
+            });
+            
+            function updateVisibleItems() {
+                visibleImages.forEach((item, index) => {
+                    if (index < currentlyVisible) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+                
+                if (currentlyVisible >= visibleImages.length) {
+                    loadMoreBtn.style.display = 'none';
+                } else {
+                    loadMoreBtn.style.display = 'inline-block';
+                }
+            }
+            
+            function updateCounters() {
+                visibleCountSpan.textContent = currentlyVisible;
+                totalCountSpan.textContent = visibleImages.length;
+            }
+            
+            // Lightbox functionality
+            galleryItems.forEach((item, index) => {
+                item.addEventListener('click', function() {
+                    currentImageIndex = visibleImages.indexOf(item);
+                    openLightbox();
+                });
+            });
+            
+            function openLightbox() {
+                const currentItem = visibleImages[currentImageIndex];
+                const img = currentItem.querySelector('img');
+                const title = currentItem.querySelector('h3').textContent;
+                const description = currentItem.querySelector('p').textContent;
+                
+                lightboxImage.src = img.src;
+                lightboxImage.alt = img.alt;
+                lightboxTitle.textContent = title;
+                lightboxDescription.textContent = description;
+                
+                lightboxModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+            
+            function closeLightbox() {
+                lightboxModal.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+            
+            function showPrevImage() {
+                currentImageIndex = currentImageIndex > 0 ? currentImageIndex - 1 : visibleImages.length - 1;
+                openLightbox();
+            }
+            
+            function showNextImage() {
+                currentImageIndex = currentImageIndex < visibleImages.length - 1 ? currentImageIndex + 1 : 0;
+                openLightbox();
+            }
+            
+            // Lightbox event listeners
+            document.querySelector('.modal-close').addEventListener('click', closeLightbox);
+            lightboxModal.addEventListener('click', function(e) {
+                if (e.target === lightboxModal) {
+                    closeLightbox();
+                }
+            });
+            
+            prevBtn.addEventListener('click', showPrevImage);
+            nextBtn.addEventListener('click', showNextImage);
+            
+            // Keyboard navigation
+            document.addEventListener('keydown', function(e) {
+                if (!lightboxModal.classList.contains('active')) return;
+                
+                switch(e.key) {
+                    case 'Escape':
+                        closeLightbox();
+                        break;
+                    case 'ArrowLeft':
+                        showPrevImage();
+                        break;
+                    case 'ArrowRight':
+                        showNextImage();
+                        break;
+                }
+            });
+        });
+    </script>
+</body>
+</html>
